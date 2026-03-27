@@ -1,0 +1,6 @@
+:root {
+  --primary-red: #e21c1c;
+  --gradient-red-orange: linear-gradient(90deg, #d32f2f 0%, #ff5722 100%);
+  --text-dark: #111;
+  --bg-light: #f8f6f6;
+}
